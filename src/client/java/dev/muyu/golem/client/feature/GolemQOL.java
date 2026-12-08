@@ -100,7 +100,7 @@ public class GolemQOL {
                 weighting
         ));
 
-        return Component.literal(String.format(" §8• §7Weighting: §b%.0f ", weighting))
+        return Component.literal(String.format(" §8• §7Quality: §b%.0f ", weighting))
                 .withStyle(style -> style.withHoverEvent(new HoverEvent.ShowText(hoverText)));
     }
 }
